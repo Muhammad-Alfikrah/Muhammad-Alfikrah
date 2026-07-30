@@ -29,9 +29,9 @@
       <ul>
         <li> <b>Computer Science Student</b> with a strong focus on Intelligent Systems.</li>
         <li> Currently developing <b>Deep Learning models</b> & <b>Web Services</b>.</li>
-        <li> Deeply interested in <b>Artificial Intelligence</b>, <b>Computer Vision</b>, and <b>Full-stack Development</b>.</li>
-        <li> Ask me about <b>Python, TensorFlow, LBPH, or Web Tech</b>.</li>
-        <li> <i>"Believe in the dream. Stand for the pride. I don't follow the path—I build it."</i></li>
+        <li> Deeply interested in <b>Artificial Intelligence</b>, <b>Computer Vision</b>, and <b>Machine Learning</b>.</li>
+        <li> Ask me about <b>Python, TensorFlow, LBPH, or Machine Learning</b>.</li>
+        <li> <i>"Believe in the dream. Stand for the pride. I don't follow the path I build it."</i></li>
       </ul>
     </td>
     <td width="40%" align="center">
