@@ -62,22 +62,13 @@ class MuhammadAlfikrah:
 
 <br/>
 
+
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muhammad-Alfikrah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Alfikrah&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/overview.svg" height="200" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/languages.svg" height="200" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Alfikrah&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Muhammad-Alfikrah&theme=tokyonight&no-frame=true&row=1&column=6" />
-</div>
-
-<br/>
 
 ## Connect With Me
 
@@ -85,7 +76,7 @@ class MuhammadAlfikrah:
   <a href="https://linkedin.com/in/muhammad-al-fikrah" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:youremail@example.com">
+  <a href="mailto:muhammadalfikrah.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
