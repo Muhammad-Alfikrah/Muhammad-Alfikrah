@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00d4ff&height=250&section=header&text=Muhammad%20Alfikrah&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Web%20Developer&descAlignY=55&descAlign=50" width="100%" />
 
 <a href="https://git.io/typing-svg">
@@ -10,9 +9,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Muhammad-Alfikrah&color=00d4ff&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/Muhammad-Alfikrah?label=Followers&style=flat-square&color=00d4ff" alt="Followers" />
-
 </div>
-
 <br/>
 
 ## About Me
@@ -36,11 +33,10 @@ class MuhammadAlfikrah:
 
 </td>
 <td width="45%" align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+<img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
 </td>
 </tr>
 </table>
-
 <br/>
 
 ## Tech Stack
@@ -49,25 +45,24 @@ class MuhammadAlfikrah:
   <b>Languages & AI/ML</b><br/>
   <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv,pytorch,matlab&theme=dark" />
 </p>
-
 <p align="center">
   <b>Web Development</b><br/>
   <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,flask,nodejs&theme=dark" />
 </p>
-
 <p align="center">
   <b>Tools & Platform</b><br/>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,docker,postman&theme=dark" />
 </p>
-
 <br/>
-
 
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/overview.svg" height="200" />
-  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/languages.svg" height="200" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Muhammad-Alfikrah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="200" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Alfikrah&layout=compact&theme=tokyonight&hide_border=true" height="200" />
+</div>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Alfikrah&theme=tokyonight&hide_border=true" height="200" />
 </div>
 
 ## Connect With Me
