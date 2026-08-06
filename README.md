@@ -58,8 +58,8 @@ class MuhammadAlfikrah:
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muhammad-Alfikrah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="200" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Alfikrah&layout=compact&theme=tokyonight&hide_border=true" height="200" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/overview.svg" height="200" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/languages.svg" height="200" />
 </div>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Alfikrah&theme=tokyonight&hide_border=true" height="200" />
