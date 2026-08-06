@@ -37,6 +37,7 @@ class MuhammadAlfikrah:
 </td>
 </tr>
 </table>
+
 <br/>
 
 ## Tech Stack
@@ -56,13 +57,11 @@ class MuhammadAlfikrah:
 <br/>
 
 ## GitHub Analytics
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/overview.svg" height="200" />
-  <img src="https://raw.githubusercontent.com/Muhammad-Alfikrah/Muhammad-Alfikrah/main/generated/languages.svg" height="200" />
-</div>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muhammad-Alfikrah&theme=tokyonight&hide_border=true" height="200" />
+</div>
+<div align="center">
+  <img src="https://ghchart.rshah.org/00d4ff/Muhammad-Alfikrah" alt="Contribution Graph" width="100%" />
 </div>
 
 ## Connect With Me
@@ -70,9 +69,6 @@ class MuhammadAlfikrah:
 <p align="center">
   <a href="https://linkedin.com/in/muhammad-al-fikrah" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:muhammadalfikrah.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
